@@ -1,0 +1,145 @@
+/* Comparison Component styles */
+.comparison-section {
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.comparison-table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.comparison-table th, 
+.comparison-table td {
+  padding: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+  line-height: 1.6;
+}
+
+.comparison-table th {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  background-color: rgba(7, 9, 14, 0.5);
+}
+
+.comparison-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Highlight column (Our Bootcamp) styling */
+.highlight-column {
+  color: var(--accent-blue) !important;
+  background: rgba(0, 173, 216, 0.04) !important;
+  border-left: 1px solid rgba(0, 173, 216, 0.2);
+  border-right: 1px solid rgba(0, 173, 216, 0.2);
+}
+
+.bootcamp-val {
+  background: rgba(0, 173, 216, 0.02);
+  border-left: 1px solid rgba(0, 173, 216, 0.15);
+  border-right: 1px solid rgba(0, 173, 216, 0.15);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.criterion-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--text-primary);
+  max-width: 200px;
+}
+
+.other-val {
+  color: var(--text-muted);
+}
+
+/* Check & Cross icons */
+.check-icon {
+  color: var(--accent-green);
+  font-weight: 700;
+  margin-right: 6px;
+  font-size: 1.1rem;
+}
+
+.cross-icon {
+  color: #ef4444;
+  font-weight: 700;
+  margin-right: 6px;
+  font-size: 1.1rem;
+}
+
+.mobile-only-label {
+  display: none;
+}
+
+/* Responsive Table Overrides (Folds table rows into clean cards on mobile!) */
+@media (max-width: 768px) {
+  .comparison-table-wrapper {
+    border: none;
+    background: transparent;
+  }
+  
+  .comparison-table, 
+  .comparison-table thead, 
+  .comparison-table tbody, 
+  .comparison-table th, 
+  .comparison-table td, 
+  .comparison-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .comparison-table thead {
+    display: none; /* Hide header completely on mobile */
+  }
+
+  .comparison-table tr {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    margin-bottom: 24px;
+    padding: 16px;
+  }
+
+  .comparison-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  }
+
+  .comparison-table td:last-child {
+    border-bottom: none;
+  }
+
+  .criterion-name {
+    font-size: 1.1rem;
+    color: var(--accent-blue);
+    padding-bottom: 8px !important;
+    border-bottom: 1px dashed var(--border-subtle) !important;
+  }
+
+  .bootcamp-val, .other-val {
+    background: transparent;
+    border: none !important;
+  }
+
+  .mobile-only-label {
+    display: inline;
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 4px;
+  }
+}

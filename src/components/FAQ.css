@@ -1,0 +1,80 @@
+/* FAQ Component styles */
+.faq-section {
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+}
+
+.faq-accordion-list {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: var(--transition-smooth);
+}
+
+.faq-item-card:hover {
+  border-color: rgba(0, 173, 216, 0.15);
+  background-color: var(--bg-card-hover);
+}
+
+.faq-item-active {
+  border-color: var(--border-active);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Question toggle button */
+.faq-question-btn {
+  width: 100%;
+  padding: 20px 24px;
+  background: transparent;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.faq-arrow {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  transition: var(--transition-smooth);
+}
+
+.faq-item-active .faq-arrow {
+  color: var(--accent-blue);
+  transform: rotate(180deg);
+}
+
+/* Answer text container */
+.faq-answer-panel {
+  padding: 0 24px 20px 24px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.04);
+  animation: fadeInUp 0.3s ease-out forwards;
+}
+
+.faq-answer-panel p {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  padding-top: 16px;
+}
+
+.blob-faq {
+  top: 30%;
+  right: -200px;
+  background: radial-gradient(circle, rgba(0, 173, 216, 0.03) 0%, rgba(0, 173, 216, 0) 70%);
+}

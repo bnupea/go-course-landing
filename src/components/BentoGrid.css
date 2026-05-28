@@ -1,0 +1,266 @@
+/* Bento Grid Layout styles */
+.bento-section {
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.bento-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition-smooth);
+}
+
+.bento-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.06) 50%, rgba(255,255,255,0));
+}
+
+.bento-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 173, 216, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  background-color: var(--bg-card-hover);
+}
+
+.bento-card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.bento-card-text {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+/* Grid Spans */
+.col-span-2 {
+  grid-column: span 2;
+}
+
+.col-span-1 {
+  grid-column: span 1;
+}
+
+.row-span-1 {
+  grid-row: span 1;
+}
+
+/* Inside Card Components: Chart */
+.performance-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: auto;
+}
+
+.chart-bar-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lang-name {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.active-lang .lang-name {
+  color: var(--accent-blue);
+  font-weight: 600;
+}
+
+.chart-bar-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.chart-bar {
+  height: 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  transition: var(--transition-smooth);
+}
+
+.chart-bar.python {
+  background: #3776AB;
+}
+
+.chart-bar.nodejs {
+  background: #339933;
+}
+
+.chart-bar.golang {
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-cyan));
+  box-shadow: 0 0 10px rgba(0, 173, 216, 0.3);
+}
+
+.chart-value {
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Shell Simulator styling */
+.terminal-shell {
+  background: #050608;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 16px;
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  margin-top: auto;
+  line-height: 1.7;
+}
+
+.terminal-line {
+  color: var(--text-secondary);
+}
+
+.terminal-line.success {
+  color: var(--accent-green);
+}
+
+.terminal-line.muted {
+  color: var(--text-muted);
+}
+
+/* Binary Comparison styling */
+.binary-comparison {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.flex-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.binary-box {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.binary-icon {
+  font-size: 1.5rem;
+}
+
+.binary-label {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.binary-size {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: var(--font-code);
+}
+
+.binary-size.highlight {
+  color: var(--accent-blue);
+  font-weight: 600;
+}
+
+.muted-box {
+  opacity: 0.5;
+}
+
+/* Salary Card Styling */
+.salary-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  gap: 20px;
+}
+
+.salary-metric {
+  display: flex;
+  flex-direction: column;
+}
+
+.salary-number {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, #ffffff 0%, var(--accent-blue) 150%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.salary-desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.salary-bullet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bullet {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* Background blob */
+.blob-bento {
+  top: 20%;
+  left: -200px;
+  background: radial-gradient(circle, rgba(0, 173, 216, 0.06) 0%, rgba(0, 173, 216, 0) 70%);
+}
+
+/* Responsive grid overrides */
+@media (max-width: 968px) {
+  .bento-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .col-span-2 {
+    grid-column: span 1;
+  }
+  .salary-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

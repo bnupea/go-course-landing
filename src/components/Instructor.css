@@ -1,0 +1,99 @@
+/* Instructor Section styles */
+.instructor-section {
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+}
+
+.instructor-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.instructor-header-layout {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.instructor-avatar-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(0, 173, 216, 0.15) 0%, rgba(0, 240, 255, 0.05) 100%);
+  border: 1px solid rgba(0, 173, 216, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+  flex-shrink: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.instructor-meta-layout h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.instructor-title-text {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  margin-top: 4px;
+  letter-spacing: 0.02em;
+}
+
+.instructor-bio-text {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Highlights */
+.instructor-achievements h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.instructor-achievements ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.instructor-achievements li {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bullet-check {
+  color: var(--accent-green);
+  font-weight: 700;
+}
+
+.blob-instructor {
+  bottom: -150px;
+  left: -150px;
+  background: radial-gradient(circle, rgba(0, 173, 216, 0.04) 0%, rgba(0, 173, 216, 0) 70%);
+}
+
+@media (max-width: 768px) {
+  .instructor-header-layout {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

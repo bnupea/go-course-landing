@@ -1,0 +1,9 @@
+/* Baseline resets to avoid interference with App.css */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #08090C;
+  color: #e2e8f0;
+  font-family: 'Golos Text', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
